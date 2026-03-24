@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Portfolio | [Your Name]</title>
+    <style>
+        /* CSS Variables for easy color changes */
+        :root {
+            --primary-color: #FF9900; /* AWS Orange */
+            --dark-bg: #232F3E;       /* AWS Dark Blue */
+            --light-bg: #ffffff;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: var(--text-color);
+        }
+
+        /* Header Section */
+        header {
+            background-color: var(--dark-bg);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        nav h1 {
+            margin: 0;
+            color: var(--primary-color);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(35, 47, 62, 0.9), rgba(35, 47, 62, 0.9)), url('https://source.unsplash.com/1600x900/?cloud,technology');
+            background-size: cover;
+            color: white;
+            padding: 150px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .hero span {
+            color: var(--primary-color);
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 10px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #e68a00;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--dark-bg);
+            border-bottom: 3px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        /* Grid Layout for Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-top: 4px solid var(--primary-color);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--dark-bg);
+        }
+
+        /* Skills Section */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            background: #f4f4f4;
+            margin: 5px 0;
+            padding: 10px;
+            border-radius: 5px;
+            border-left: 5px solid var(--primary-color);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-bg);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 2rem; }
+            nav { flex-direction: column; }
+            nav ul { margin-top: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h1>Sivamaalini MJ</h1>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Hi, I'm <span>Sivamaalini</span></h2>
+        <p>Aspiring Cloud Engineer | AWS Certified</p>
+        <p>Fresher | CSE Student</p>
+        <a href="#contact" class="btn">Hire Me</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            A passionate Computer Science Engineering fresher with a strong interest in Cloud Computing and DevOps. 
+            I am AWS Certified Cloud Practitioner and have hands-on experience with core AWS services like EC2, S3, and IAM. 
+            I am eager to learn, grow, and contribute to building scalable cloud solutions.
+        </p>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="container">
+        <h2 class="section-title">Certifications</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>AWS Certified Cloud Practitioner</h3>
+                <p><strong>Issued by:</strong> Amazon Web Services</p>
+                <p><strong>Date:</strong> [Month Year]</p>
+                <p><strong>Credential ID:</strong> [Your ID]</p>
+            </div>
+            <!-- Add more cards if you have more certs -->
+            <div class="card">
+                <h3>AWS Educate</h3>
+                <p>Completed various labs and courses on Cloud Architecture and Storage fundamentals.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Cloud & DevOps</h3>
+                <ul class="skills-list">
+                    <li>AWS (EC2, S3, IAM, VPC, Lambda)</li>
+                    <li>Linux Basics (Ubuntu/Amazon Linux)</li>
+                    <li>Git & GitHub</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Programming</h3>
+                <ul class="skills-list">
+                    <li>Python (Basics/Boto3)</li>
+                    <li>SQL Basics</li>
+                    <li>HTML & CSS</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Static Website Hosting on S3</h3>
+                <p>Hosted a portfolio website on AWS S3 with public access configured and bucket policies applied.</p>
+                <p><strong>Tech used:</strong> AWS S3, IAM, HTML/CSS</p>
+            </div>
+            <div class="card">
+                <h3>Linux Web Server on EC2</h3>
+                <p>Launched an Ubuntu EC2 instance, installed Apache web server, and configured Security Groups for HTTP access.</p>
+                <p><strong>Tech used:</strong> AWS EC2, Linux, Security Groups</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container">
+        <h2 class="section-title">Contact</h2>
+        <div style="text-align: center;">
+            <p><strong>Email:</strong> cvamaalini@gmail.com</p>
+            <p><strong>LinkedIn:</strong> <a href="#">www.linkedin.com/in/sivamaalini-m-j-5a62a6325</a></p>
+            <p><strong>GitHub:</strong> <a href="#">github.com/Sivamaalini</a></p>
+            <br>
+            <a href="mailto:your.email@example.com" class="btn">Send Email</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sivamaalini MJ. Built with HTML & Hosted on AWS S3.</p>
+    </footer>
+
+</body>
+</html>
